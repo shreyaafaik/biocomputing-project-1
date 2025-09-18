@@ -1,0 +1,2 @@
+Residue_i	Residue_j	Distance
+Residue_28	Residue_46	21.276

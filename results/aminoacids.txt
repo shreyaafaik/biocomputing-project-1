@@ -1,0 +1,10 @@
+>cds_chimpanzee amino acids
+<?xml version="1.0" encoding="
+>cds_fruitfly amino acids
+VIRVRAVPWL
+>cds_humans amino acids
+I*GRLALLGE
+>cds_mouse amino acids
+Q*REALSGSA
+>cds_rat amino acids
+*PLRRLLPAL

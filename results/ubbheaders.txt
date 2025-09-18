@@ -1,0 +1,5 @@
+../../data/Q1/ubb_chimpanzee.fasta:>NM_001009117.2 Pan troglodytes ubiquitin B (UBB), mRNA
+../../data/Q1/ubb_fruitfly.fasta:>NM_132078.2 Drosophila melanogaster uncharacterized protein (CG11700), mRNA
+../../data/Q1/ubb_humans.fasta:>NM_001281716.2 Homo sapiens ubiquitin B (UBB), transcript variant 2, mRNA
+../../data/Q1/ubb_mouse.fasta:>NM_011664.5 Mus musculus ubiquitin B (Ubb), transcript variant 1, mRNA
+../../data/Q1/ubb_rat.fasta:>NM_001409092.1 Rattus norvegicus ubiquitin B (Ubb), transcript variant 1, mRNA

@@ -1,0 +1,55 @@
+>cds_chimpanzee codons
+<?x
+ml 
+ver
+sio
+n="
+1.0
+" e
+nco
+din
+g="
+>cds_fruitfly codons
+GTC
+ATA
+CGT
+GTG
+CGC
+GCA
+GTG
+CCC
+TGG
+CTA
+>cds_humans codons
+ATT
+TAG
+GGG
+CGG
+TTG
+GCT
+TTG
+TTG
+GGT
+GAG
+>cds_mouse codons
+CAG
+TGA
+CGA
+GAG
+GCT
+TTG
+TCC
+GGT
+TCG
+GCG
+>cds_rat codons
+TAA
+CCA
+CTC
+AGG
+CGG
+CTT
+CTC
+CCA
+GCC
+CTC

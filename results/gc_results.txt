@@ -1,0 +1,6 @@
+*.fasta	0	0	
+ubb_chimpanzee.fasta	841	457	54.34
+ubb_fruitfly.fasta	1362	672	49.33
+ubb_humans.fasta	1097	563	51.32
+ubb_mouse.fasta	1165	631	54.16
+ubb_rat.fasta	1163	648	55.71
